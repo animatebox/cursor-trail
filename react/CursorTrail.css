@@ -1,0 +1,25 @@
+/**
+ * AnimateBox.dev — Cursor Trail
+ * https://animatebox.dev
+ *
+ * Default --ab-trail-color: #ffffff (dark UIs). Use #000000 on light backgrounds.
+ */
+
+.ab-cursor-trail {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.ab-cursor-trail__dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 999px;
+  background: var(--ab-trail-color, #ffffff);
+  opacity: 0;
+  will-change: transform, opacity;
+  transform: translate3d(-100px, -100px, 0);
+}
